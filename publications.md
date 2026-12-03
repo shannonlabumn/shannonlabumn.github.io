@@ -4,6 +4,8 @@ title: Publications
 bigimg: "/img/folks_in_field.png"
 ---
 ### 2026
+* Katharina Schmidt, Jennifer Kimball, Laura M. Shannon. “Building Resilient Agricultural Systems Using Traditional Germplasm and Modern Breeding Technologies.” Phyton-International Journal of Experimental Botany, n.d., pages. [https://doi.org/10.32604/phyton.2026.090206](https://doi.org/10.32604/phyton.2026.090206).
+
 * Kaur, H., Dornbusch, M., Shannon, L. M., & Samac, D. A. (2026). Impact of increased population size and three reference genomes on the development of linkage maps in alfalfa. Crop Science, 66, e70361. [https://doi.org/10.1002/csc2.70361](https://doi.org/10.1002/csc2.70361)
 
 * Bower-Jernigan Litschewski, L., Anderson, N. O., & Shannon, L. M. (2026). The Arctic Daisy, Chrysanthemum arcticum, Trifecta Is a Genetically Variable Polyploid Series. Genes, 17(4), 444. [https://doi.org/10.3390/genes17040444](https://doi.org/10.3390/genes17040444)
